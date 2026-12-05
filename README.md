@@ -1,6 +1,9 @@
 # freecare
 
-Should your Maryland hospital bill be free? A one-page checker that answers in about a minute, using Maryland's own rules and your hospital's own policy, then fills the state application on your phone. It runs entirely in your browser: nothing you type is sent anywhere.
+**In short:** Should your Maryland hospital bill be free? This free web tool answers in about a minute using Maryland law and your hospital's own policy, then fills in the state's application on your phone. Nothing you type ever leaves your device.
+
+- **Built on the real rules:** state law plus all 19 hospital policies on Maryland's list, in English and Spanish.
+- **Checked:** 125 automated tests, including one that proves the page sends nothing anywhere.
 
 Live: https://akadigari.github.io/freecare/
 
